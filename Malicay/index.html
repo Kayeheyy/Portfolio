@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kayesha Jeah - Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <!-- Star Particle Background -->
+  <div class="starfield" id="starfield"></div>
+  
+  <!-- Mouse Light Trail -->
+  <div class="mouse-light" id="mouseLight"></div>
+  
+  <!-- Glowing Background Orbs -->
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+  <div class="orb orb3"></div>
+  <div class="orb orb4"></div>
+  <div class="orb orb5"></div>
+  <div class="orb orb6"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <header>
+    <h1>Kayesha Jeah</h1>
+    <div class="nav-container">
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#portfolio">Projects</a></li>
+          <li><a href="#activities">Activities</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="themeToggle">
+        <i class="fas fa-moon"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HOME ===== -->
+  <section id="home" class="home reveal">
+    <div class="home-text">
+      <span id="role-text">🚀 Information Technology Student</span>
+      <h2>Kayesha <span class="gradient">Malicay</span></h2>
+      <p>
+      Curious. Creative. Tech-driven. I am an Information Technology student passionate about web development, programming, and continuous learning. Every project I build is a step toward my growth in the tech world.
+      </p>
+      <div class="btn-group">
+        <a href="#portfolio" class="btn"><i class="fas fa-rocket"></i> View Projects</a>
+        <a href="#contact" class="btn"><i class="fas fa-envelope"></i> Contact Me</a>
+      </div>
+      <div class="home-social">
+        <a href="https://www.facebook.com/kaye.sha.9484" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/kaye.hey/" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://github.com/Kayeheyy" target="_blank"><i class="fab fa-github"></i></a>
+      </div>
+    </div>
+    <div class="home-image">
+      <img
+        src="robot.gif"
+        alt="Robot Animation"
+        class="robot"
+      />
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="about reveal">
+    <div class="about-content">
+      <img src="kayi.jpg" alt="Profile Photo" />
+      <div class="about-text">
+        <h2>About <span class="gradient">Me</span></h2>
+        <p>
+          I'm a passionate Information Technology student with a strong interest in web development, UI/UX design, and emerging technologies. I enjoy creating digital experiences that are both functional and visually appealing.
+        </p>
+        <p>
+        I believe in continuous learning and pushing the boundaries of what's possible with technology.
+        </p>
+        
+        <!-- Show More Button -->
+        <button id="about-toggle" class="show-more-btn">
+          <span class="btn-text">Show more</span>
+          <i class="fas fa-chevron-down"></i>
+        </button>
+        
+        <!-- Additional content that will appear below the button -->
+        <div class="about-extra">
+          <p>In my College journey, I have experience working with various programming languages including JavaScript, C#, Java, CSS, HTML. My current focus is on full-stack web development and creating responsive, user-friendly applications.</p>
+          <p>Personally, enjoy quiet moments with books, games, and sci-fi films that let me explore new worlds. I feel most alive in nature—surrounded by mountains, greenery, and the calm of the ocean. With the mindset “ad astra per aspera”—to the stars through challenges—I keep moving forward with determination and purpose.</p>
+        </div>
+        
+        <div class="hobbies">
+          <h3>My Hobbies</h3>
+          <div class="hobbies-list">
+            <div class="hobby">
+              <i class="fas fa-book"></i>
+              <span>Reading Novels</span>
+            </div>
+            <div class="hobby">
+              <i class="fas fa-film"></i>
+              <span>Watching Movies/Tv Shows</span>
+            </div>
+            <div class="hobby">
+              <i class="fas fa-gamepad"></i>
+              <span>Gaming</span>
+            </div>
+            <div class="hobby">
+              <i class="fas fa-music"></i>
+              <span>Listening to music</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION ===== -->
+  <section id="education" class="education reveal">
+    <h2 class="section-title">Education</h2>
+    <div class="education-container">
+      <div class="education-card">
+        <div class="education-icon">
+          <i class="fas fa-graduation-cap"></i>
+        </div>
+        <h3>Bachelor of Science in Information Technology</h3>
+        <p class="school">Davao del Sur State College</p>
+        <p class="year">2023 - Present</p>
+      </div>
+      
+      <div class="education-card">
+        <div class="education-icon">
+          <i class="fas fa-school"></i>
+        </div>
+        <h3>Junior-Senior High School</h3>
+        <p class="school">Davao del Sur School of Fisheries</p>
+        <p class="year">2017 - 2023</p>
+      </div>
+      
+      <div class="education-card">
+        <div class="education-icon">
+          <i class="fas fa-book"></i>
+        </div>
+        <h3>Elementary School</h3>
+        <p class="school">Baybay Elementary School</p>
+        <p class="year">2012 - 2017</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PORTFOLIO ===== -->
+  <section id="portfolio" class="portfolio reveal">
+    <h2 class="section-title">My Projects</h2>
+    <div class="portfolio-grid">
+      <!-- Project 1: Promotional Poster -->
+      <div class="card">
+        <img src="iPhone.png" alt="Promotional Poster" />
+        <h3>Promotional Poster</h3>
+        <p>A creative promotional poster designed for marketing campaigns, featuring modern design elements and compelling visuals.</p>
+        
+        <!-- Tools Used Section -->
+        <div class="project-tools">
+          <h4>Tools & Technologies Used:</h4>
+          <div class="tools-list">
+            <span class="tool-tag canva">
+              <i class="fas fa-palette"></i>
+              Canva
+            </span>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Project 2: E-commerce Website -->
+      <div class="card">
+        <img src="web.png" alt="E-commerce Website" />
+        <h3>E-Commerce Website</h3>
+        <p>A fully functional e-commerce platform with user authentication, product management, and secure payment processing.</p>
+        
+        <!-- Tools Used Section -->
+        <div class="project-tools">
+          <h4>Tools & Technologies Used:</h4>
+          <div class="tools-list">
+            <span class="tool-tag wix">
+              <i class="fas fa-globe"></i>
+              Wix
+            </span>
+            <span class="tool-tag canva">
+              <i class="fas fa-palette"></i>
+              Canva
+            </span>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Project 3: Market Management System -->
+      <div class="card">
+        <img src="system.png" alt="Market Management System" />
+        <h3>Market Management System</h3>
+        <p>A comprehensive system for managing market operations, inventory, sales tracking, and customer relationships.</p>
+        
+        <!-- Tools Used Section -->
+        <div class="project-tools">
+          <h4>Tools & Technologies Used:</h4>
+          <div class="tools-list">
+            <span class="tool-tag csharp">
+              <i class="fas fa-code"></i>
+              C#
+            </span>
+            <span class="tool-tag mysql">
+              <i class="fas fa-database"></i>
+              MySQL
+            </span>
+            <span class="tool-tag visualstudio">
+              <i class="fas fa-laptop-code"></i>
+              Visual Studio
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ACTIVITIES ===== -->
+  <section id="activities" class="activities reveal">
+    <h2 class="section-title">My Activities</h2>
+    <div class="activities-grid">
+      
+      <!-- Activity 1: Card Hover -->
+      <div class="activity-card">
+        <div class="activity-preview">
+          <div class="preview-card">
+            <img src="kayesha.jpg" class="preview-img">
+            <h3>Hi! I'm Kaye.</h3>
+            <h5>I'm an IT student of DSSC</h5>
+            <button class="preview-btn">ABOUT ME</button>
+            <div class="preview-info hide">
+              <p>I'm a self made programmer.</p>
+            </div>
+          </div>
+        </div>
+        <div class="activity-info">
+          <h3>Card Hover Effect</h3>
+          <p>Interactive card with hover animations and toggle functionality. Features smooth transitions and a clean design.</p>
+          <div class="activity-tabs">
+            <button class="tab-btn active" data-tab="html1">HTML</button>
+            <button class="tab-btn" data-tab="css1">CSS</button>
+            <button class="tab-btn" data-tab="js1">JS</button>
+          </div>
+          <div class="tab-content">
+            <div class="code-panel active" id="html1">
+              <pre><code>&lt;div class="card"&gt;
+            &lt;img src="kayesha.jpg" class="img"&gt;
+            &lt;h1&gt;Hi! I'm Kaye.&lt;/h1&gt;
+            &lt;h5&gt;I'm an IT student of DSSC&lt;/h5&gt;
+            &lt;button id="btn-aboutme"&gt;ABOUT ME&lt;/button&gt;
+            &lt;div id="info" class="hide"&gt;
+            &lt;p&gt;I'm a self made programmer.&lt;/p&gt;
+            &lt;/div&gt;
+            &lt;/div&gt;</code></pre>
+            </div>
+            <div class="code-panel" id="css1">
+              <pre><code>.card {
+  width: 300px;
+  text-align: center;
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 25%;
+  object-fit: cover;
+}
+
+.hide {
+  display: none;
+}</code></pre>
+            </div>
+            <div class="code-panel" id="js1">
+              <pre><code>const btnAboutme = document.getElementById('btn-aboutme');
+const divAboutme = document.getElementById('info');
+
+btnAboutme.addEventListener('click', function() {
+  if(divAboutme.classList.contains('hide')) {
+    divAboutme.classList.remove('hide')
+    btnAboutme.textContent = "Show less";
+  } else {
+    divAboutme.classList.add('hide');
+    btnAboutme.textContent = "ABOUT ME";
+  }
+});</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Activity 2: Dark Mode -->
+      <div class="activity-card">
+        <div class="activity-preview dark-mode-preview">
+          <div class="preview-section">
+            <h3>Kayesha Jeah M. Malicay</h3>
+            <p>Light and Dark Mode Toggle Example</p>
+            <div>
+              <img src="1.gif" alt="styled image">
+            </div>
+          </div>
+          <button class="preview-toggle">Toggle Dark Mode</button>
+        </div>
+        <div class="activity-info">
+          <h3>Dark Mode Toggle</h3>
+          <p>Simple dark/light mode toggle with CSS classes. Changes the background and text colors for better readability.</p>
+          <div class="activity-tabs">
+            <button class="tab-btn active" data-tab="html2">HTML</button>
+            <button class="tab-btn" data-tab="css2">CSS</button>
+            <button class="tab-btn" data-tab="js2">JS</button>
+          </div>
+          <div class="tab-content">
+            <div class="code-panel active" id="html2">
+              <pre><code>&lt;section class="section"&gt;
+  &lt;h1&gt;Kayesha Jeah M. Malicay&lt;/h1&gt;
+  &lt;p&gt;Light and Dark Mode Toggle Example&lt;/p&gt;
+  &lt;div&gt;
+    &lt;img src="robottt.jpg" alt="styled image"&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+&lt;button onclick="toggleDarkMode()"&gt;Toggle Dark Mode&lt;/button&gt;</code></pre>
+            </div>
+            <div class="code-panel" id="css2">
+              <pre><code>body {
+  background-color: white;
+  color: black;
+}
+
+.dark-mode {
+  background-color: rgb(82, 0, 0);
+  color: white;
+}</code></pre>
+            </div>
+            <div class="code-panel" id="js2">
+              <pre><code>function toggleDarkMode() {
+  document.body.classList.toggle("dark-mode");
+}</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Activity 3: Toggle Dark Mode with Text -->
+      <div class="activity-card">
+        <div class="activity-preview dark-mode-text-preview">
+          <h3>Hi! Kayesha Jeah</h3>
+          <p id="preview-modeText">Light and Dark Mode Toggle</p>
+          <button class="preview-toggle-text">Toggle Dark Mode</button>
+        </div>
+        <div class="activity-info">
+          <h3>Dark Mode with Text Change</h3>
+          <p>Enhanced dark mode toggle that also changes text content based on the current theme.</p>
+          <div class="activity-tabs">
+            <button class="tab-btn active" data-tab="html3">HTML</button>
+            <button class="tab-btn" data-tab="css3">CSS</button>
+            <button class="tab-btn" data-tab="js3">JS</button>
+          </div>
+          <div class="tab-content">
+            <div class="code-panel active" id="html3">
+              <pre><code>&lt;h1&gt;Hi! Kayesha Jeah &lt;/h1&gt;
+&lt;p id="modeText"&gt;Light and Dark Mode Toggle&lt;/p&gt;
+&lt;button onclick="toggleDarkMode()"&gt;Toggle Dark Mode&lt;/button&gt;</code></pre>
+            </div>
+            <div class="code-panel" id="css3">
+              <pre><code>body, button {
+  background-color: pink;
+}
+
+.dark-mode {
+  background-color: black;
+  color: pink;
+}</code></pre>
+            </div>
+            <div class="code-panel" id="js3">
+              <pre><code>function toggleDarkMode() {
+  document.body.classList.toggle("dark-mode");
+  let p = document.getElementById("modeText");
+  if (document.body.classList.contains("dark-mode")) {
+    p.innerText = "Welcome!";
+  } else {
+    p.innerText = "Ambot dili nakooooooo";
+  }
+}</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Activity 4: Grocery List -->
+      <div class="activity-card">
+        <div class="activity-preview list-preview">
+          <ul id="preview-container"></ul>
+          <div class="list-controls">
+            <label for="preview-textbox">Enter Item: </label>
+            <input type="text" id="preview-textbox">
+            <div>
+              <button id="preview-addItem">Add Item</button>
+              <button id="preview-highlightAll">Highlight All</button>
+              <button id="preview-removeAll">Remove All</button>
+            </div>
+          </div>
+        </div>
+        <div class="activity-info">
+          <h3>Grocery List Manager</h3>
+          <p>Interactive grocery list with add, highlight, and remove functionality. Demonstrates DOM manipulation with JavaScript.</p>
+          <div class="activity-tabs">
+            <button class="tab-btn active" data-tab="html4">HTML</button>
+            <button class="tab-btn" data-tab="css4">CSS</button>
+            <button class="tab-btn" data-tab="js4">JS</button>
+          </div>
+          <div class="tab-content">
+            <div class="code-panel active" id="html4">
+              <pre><code>&lt;ul id="container"&gt;&lt;/ul&gt;
+&lt;label for="textbox"&gt;Enter Item: &lt;/label&gt;
+&lt;input type="text" id="textbox"&gt;
+&lt;div&gt;
+  &lt;button id="addItem"&gt;Add Item&lt;/button&gt;
+  &lt;button id="highlightAll"&gt;Highlight All&lt;/button&gt;
+  &lt;button id="removeAll"&gt;Remove All&lt;/button&gt;
+&lt;/div&gt;</code></pre>
+            </div>
+            <div class="code-panel" id="css4">
+              <pre><code>/* No specific CSS for this activity */</code></pre>
+            </div>
+            <div class="code-panel" id="js4">
+              <pre><code>addItem.onclick = function () {
+  let textbox = document.getElementById("textbox")
+  let container = document.getElementById("container")
+  let li = document.createElement("li");
+  li.textContent = textbox.value;
+  container.appendChild(li);
+}
+
+highlightAll.onclick = function () {
+  ali = document.querySelectorAll("li");
+  for (content of ali) {
+    content.style = "color: blue;";
+  }
+}
+
+removeAll.onclick = function () {
+  ali = document.querySelectorAll("li");
+  for (content of ali) {
+    content.remove();
+  }
+}</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="contact reveal">
+    <h2 class="section-title">Get In Touch</h2>
+    <div class="contact-container">
+      <form class="contact-form">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/kaye.sha.9484" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/kaye.hey/" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://github.com/Kayeheyy" target="_blank"><i class="fab fa-github"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SCROLL BUTTONS ===== -->
+  <div class="scroll-btns">
+    <div onclick="scrollToTop()"><i class="fas fa-arrow-up"></i></div>
+    <div onclick="scrollToBottom()"><i class="fas fa-arrow-down"></i></div>
+  </div>    
+
+  <script src="script.js"></script>
+</body>
+</html>
